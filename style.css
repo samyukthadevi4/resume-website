@@ -1,0 +1,107 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 50px;
+    background: white;
+    color: #333;
+}
+header{
+    background-color: #004080;
+    color: white;
+    padding: 0%;
+    text-align: center;
+}
+section{
+    margin: 50px 0;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0,1);
+    color:black;
+}
+.profile-img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: block;
+    margin: right;
+}
+.About Me-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.contact-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.education-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.email-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.github-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.linkedin-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.location-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.projects-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.skills-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.social media{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.twitter-img{
+    width: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.education{
+    background-color: #6d28d9;
+}
+.Skills{
+    background-color: #16a34a;
+}
+.Projects{
+    background-color: #159e0b;
+}
+.Social Media{
+    background-color: #f2f8f8;
+}
+.Contacts{
+    background-color: #dc2626;
+}
+.About Me{
+    background-color: #f2f8f8;
+}
+.Contact Me{
+    background-color: #f2f8f8;
+}
+
+h1,h2{
+    margin-bottom: 25px;
+}
